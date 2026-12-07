@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { usuarioService } from '../services/usuarioService'
-import { lerUsuarioIdPersistido, persistirUsuarioId } from './authStorage'
+import { lerUsuarioIdPersistido, persistirUsuarioId } from './AuthStorage'
 
 const AuthContext = createContext(null)
 
