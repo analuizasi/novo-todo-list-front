@@ -1,0 +1,47 @@
+/*
+ * Cores — Adaptado para paleta em tons de verde (fundo claro com acentos verdes).
+ *
+ * NOTA DE CONTRASTE (WCAG AA):
+ * Como os tons de verde fornecidos são extremamente claros, usar texto branco
+ * sobre eles ou sobre o fundo claro causaria falha grave de acessibilidade.
+ * Portanto, mantemos um tom verde-escuro/grafite (`#1F382B`) para textos e
+ * elementos sobre superfícies verdes ou claras.
+ */
+:root {
+  /* ---- Neutros: fundo, superfície e texto -------------------------------
+   * Tons de verde bem suaves/claros para backgrounds e superfícies. */
+  --background: #d6fcd1; /* verde claro suave (fundo principal) */
+  --surface: #caffdd; /* tom menta claro para cards/painéis */
+  --surface-raised: #e8fde5; /* tom ainda mais claro para modais/dropdowns */
+  --on-surface: #1f382b; /* verde-escuro/grafite para garantir contraste e leitura */
+  --on-surface-muted: #4a6b57; /* texto secundário em tom verde médio */
+  --outline: #bdeabf; /* bordas e divisores sutis */
+
+  /* ---- Cores de marca ("primitivas") ------------------------------------
+   * Tons verdes da paleta para destaque e estados do sistema. */
+  --primary: #b5ffb3; /* verde pastel vívido — ação principal */
+  --primary-pressed: #8ce68a; /* verde um pouco mais escuro — hover/pressed */
+  --on-primary: var(--on-surface); /* texto escuro para contraste no verde claro */
+  --secondary: #bdeabf; /* verde sálvia/suave */
+  --on-secondary: var(--on-surface);
+  --accent: #bdffb2; /* verde limão/brilhante para destaque */
+  --on-accent: var(--on-surface);
+  --success: #bdeabf;
+  --on-success: var(--on-surface);
+  --warning: #f3c267; /* mantido tom quente apenas para alertas se necessário */
+  --on-warning: #4a3b31;
+  --danger: #e2777a; /* mantido tom avermelhado para erros/ações destrutivas */
+  --on-danger: #ffffff;
+
+  /* ---- Tokens semânticos -------------------------------------------------
+   * Camada de intenção de uso referenciando as variáveis primitivas. */
+  --text-heading: var(--on-surface);
+  --text-body: var(--on-surface);
+  --text-muted: var(--on-surface-muted);
+  --text-link: #156934; /* tom de verde escuro para links legíveis */
+  --text-link-hover: #0d4722;
+  --surface-page: var(--background);
+  --surface-card: var(--surface);
+  --border-subtle: var(--outline);
+  --focus-ring: #2e8b57; /* contorno de foco em verde legível */
+}
