@@ -23,6 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
+# Backups
 src-backup/
 todo-list-main-primeira-etapa/
 src/.git-backup/
